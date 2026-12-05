@@ -1,0 +1,1691 @@
+{
+ "name": "TotalSegmentator (total, v2)",
+ "source": "https://github.com/wasserth/TotalSegmentator",
+ "systems": [
+  {
+   "id": "skeletal",
+   "en": "Skeletal",
+   "th": "ระบบกระดูก"
+  },
+  {
+   "id": "muscular",
+   "en": "Muscular",
+   "th": "ระบบกล้ามเนื้อ"
+  },
+  {
+   "id": "cardiovascular",
+   "en": "Cardiovascular",
+   "th": "ระบบหัวใจและหลอดเลือด"
+  },
+  {
+   "id": "respiratory",
+   "en": "Respiratory",
+   "th": "ระบบทางเดินหายใจ"
+  },
+  {
+   "id": "digestive",
+   "en": "Digestive",
+   "th": "ระบบทางเดินอาหาร"
+  },
+  {
+   "id": "urogenital",
+   "en": "Urogenital",
+   "th": "ระบบสืบพันธุ์และปัสสาวะ"
+  },
+  {
+   "id": "nervous",
+   "en": "Nervous",
+   "th": "ระบบประสาท"
+  },
+  {
+   "id": "endocrine",
+   "en": "Endocrine",
+   "th": "ระบบต่อมไร้ท่อ"
+  },
+  {
+   "id": "lymphatic",
+   "en": "Lymphatic / immune",
+   "th": "ระบบน้ำเหลืองและภูมิคุ้มกัน"
+  }
+ ],
+ "labels": [
+  {
+   "id": 1,
+   "key": "spleen",
+   "name": {
+    "en": "Spleen",
+    "th": "ม้าม"
+   },
+   "system": "lymphatic",
+   "color": "#9d3b5a",
+   "description": {
+    "en": "Largest lymphoid organ, left upper quadrant beneath ribs 9–11; filters blood and recycles old red cells.",
+    "th": "อวัยวะน้ำเหลืองที่ใหญ่ที่สุด อยู่ช่องท้องด้านซ้ายบนใต้ซี่โครงที่ 9–11 ทำหน้าที่กรองเลือดและทำลายเม็ดเลือดแดงเก่า"
+   }
+  },
+  {
+   "id": 2,
+   "key": "kidney_right",
+   "name": {
+    "en": "Right kidney",
+    "th": "ไตขวา"
+   },
+   "system": "urogenital",
+   "color": "#c8643c",
+   "description": {
+    "en": "Retroperitoneal organ that filters blood to make urine; lies slightly lower than the left because of the liver.",
+    "th": "อวัยวะหลังเยื่อบุช่องท้อง กรองเลือดสร้างปัสสาวะ อยู่ต่ำกว่าไตซ้ายเล็กน้อยเพราะมีตับอยู่ด้านบน"
+   }
+  },
+  {
+   "id": 3,
+   "key": "kidney_left",
+   "name": {
+    "en": "Left kidney",
+    "th": "ไตซ้าย"
+   },
+   "system": "urogenital",
+   "color": "#d9774f",
+   "description": {
+    "en": "Retroperitoneal organ at about T12–L3; hilum faces medially with renal vein, artery and pelvis.",
+    "th": "อวัยวะหลังเยื่อบุช่องท้องระดับประมาณ T12–L3 ขั้วไต (hilum) หันเข้าด้านในมีหลอดเลือดดำ แดง และกรวยไต"
+   }
+  },
+  {
+   "id": 4,
+   "key": "gallbladder",
+   "name": {
+    "en": "Gallbladder",
+    "th": "ถุงน้ำดี"
+   },
+   "system": "digestive",
+   "color": "#4caf50",
+   "description": {
+    "en": "Pear-shaped sac on the inferior surface of the liver that stores and concentrates bile; near-water density on CT.",
+    "th": "ถุงรูปลูกแพร์ใต้ผิวล่างของตับ เก็บและทำให้น้ำดีเข้มข้น ใน CT มีความหนาแน่นใกล้เคียงน้ำ"
+   }
+  },
+  {
+   "id": 5,
+   "key": "liver",
+   "name": {
+    "en": "Liver",
+    "th": "ตับ"
+   },
+   "system": "digestive",
+   "color": "#8b4a2b",
+   "description": {
+    "en": "Largest solid organ, right upper quadrant; metabolism, bile production, dual blood supply (portal vein + hepatic artery).",
+    "th": "อวัยวะตันที่ใหญ่ที่สุด อยู่ช่องท้องขวาบน ทำหน้าที่เมแทบอลิซึม สร้างน้ำดี ได้รับเลือดสองทาง (หลอดเลือดดำพอร์ทัล + หลอดเลือดแดงตับ)"
+   }
+  },
+  {
+   "id": 6,
+   "key": "stomach",
+   "name": {
+    "en": "Stomach",
+    "th": "กระเพาะอาหาร"
+   },
+   "system": "digestive",
+   "color": "#e8a87c",
+   "description": {
+    "en": "J-shaped dilatation of the gut in the left upper quadrant between oesophagus and duodenum; often contains air/fluid.",
+    "th": "ส่วนขยายของทางเดินอาหารรูปตัว J อยู่ช่องท้องซ้ายบน ระหว่างหลอดอาหารกับลำไส้เล็กส่วนต้น มักมีลมหรือน้ำอยู่ภายใน"
+   }
+  },
+  {
+   "id": 7,
+   "key": "pancreas",
+   "name": {
+    "en": "Pancreas",
+    "th": "ตับอ่อน"
+   },
+   "system": "digestive",
+   "color": "#f2c14e",
+   "description": {
+    "en": "Retroperitoneal gland across L1–L2: head in the duodenal C-loop, tail toward the splenic hilum; exocrine and endocrine.",
+    "th": "ต่อมหลังเยื่อบุช่องท้องพาดผ่านระดับ L1–L2 ส่วนหัวอยู่ในโค้งตัว C ของลำไส้เล็กส่วนต้น ส่วนหางชี้ไปทางขั้วม้าม มีทั้งหน้าที่ต่อมมีท่อและไร้ท่อ"
+   }
+  },
+  {
+   "id": 8,
+   "key": "adrenal_gland_right",
+   "name": {
+    "en": "Right adrenal gland",
+    "th": "ต่อมหมวกไตขวา"
+   },
+   "system": "endocrine",
+   "color": "#ff6f91",
+   "description": {
+    "en": "Thin Y/inverted-V shaped gland above the right kidney, posterior to the IVC; secretes cortisol, aldosterone and catecholamines.",
+    "th": "ต่อมบางรูปตัว Y หรือ V คว่ำ อยู่เหนือไตขวาด้านหลังหลอดเลือดดำใหญ่ส่วนล่าง หลั่งคอร์ติซอล อัลโดสเตอโรน และแคทีโคลามีน"
+   }
+  },
+  {
+   "id": 9,
+   "key": "adrenal_gland_left",
+   "name": {
+    "en": "Left adrenal gland",
+    "th": "ต่อมหมวกไตซ้าย"
+   },
+   "system": "endocrine",
+   "color": "#ff8fab",
+   "description": {
+    "en": "Lambda-shaped gland anteromedial to the upper pole of the left kidney, lateral to the crus of the diaphragm.",
+    "th": "ต่อมรูปแลมบ์ดาอยู่ด้านหน้าในของขั้วบนไตซ้าย ด้านข้างของขากะบังลม"
+   }
+  },
+  {
+   "id": 10,
+   "key": "lung_upper_lobe_left",
+   "name": {
+    "en": "Left lung, upper lobe",
+    "th": "ปอดซ้าย กลีบบน"
+   },
+   "system": "respiratory",
+   "color": "#7fb3d5",
+   "description": {
+    "en": "Upper lobe of the left lung including the lingula; separated from the lower lobe by the oblique fissure.",
+    "th": "กลีบบนของปอดซ้ายรวมส่วนลิงกูลา แยกจากกลีบล่างด้วยร่องเฉียง (oblique fissure)"
+   }
+  },
+  {
+   "id": 11,
+   "key": "lung_lower_lobe_left",
+   "name": {
+    "en": "Left lung, lower lobe",
+    "th": "ปอดซ้าย กลีบล่าง"
+   },
+   "system": "respiratory",
+   "color": "#5499c7",
+   "description": {
+    "en": "Posterior-inferior lobe of the left lung resting on the diaphragm.",
+    "th": "กลีบด้านหลังล่างของปอดซ้าย วางอยู่บนกะบังลม"
+   }
+  },
+  {
+   "id": 12,
+   "key": "lung_upper_lobe_right",
+   "name": {
+    "en": "Right lung, upper lobe",
+    "th": "ปอดขวา กลีบบน"
+   },
+   "system": "respiratory",
+   "color": "#a9cce3",
+   "description": {
+    "en": "Upper lobe of the right lung, above the horizontal fissure.",
+    "th": "กลีบบนของปอดขวา อยู่เหนือร่องแนวนอน (horizontal fissure)"
+   }
+  },
+  {
+   "id": 13,
+   "key": "lung_middle_lobe_right",
+   "name": {
+    "en": "Right lung, middle lobe",
+    "th": "ปอดขวา กลีบกลาง"
+   },
+   "system": "respiratory",
+   "color": "#85c1e9",
+   "description": {
+    "en": "Wedge-shaped lobe between horizontal and oblique fissures, adjacent to the right heart border.",
+    "th": "กลีบรูปลิ่มระหว่างร่องแนวนอนและร่องเฉียง อยู่ชิดขอบหัวใจด้านขวา"
+   }
+  },
+  {
+   "id": 14,
+   "key": "lung_lower_lobe_right",
+   "name": {
+    "en": "Right lung, lower lobe",
+    "th": "ปอดขวา กลีบล่าง"
+   },
+   "system": "respiratory",
+   "color": "#2e86c1",
+   "description": {
+    "en": "Largest lobe of the right lung, posterior and inferior, resting on the right hemidiaphragm.",
+    "th": "กลีบที่ใหญ่ที่สุดของปอดขวา อยู่ด้านหลังและล่าง วางบนกะบังลมด้านขวา"
+   }
+  },
+  {
+   "id": 15,
+   "key": "esophagus",
+   "name": {
+    "en": "Oesophagus",
+    "th": "หลอดอาหาร"
+   },
+   "system": "digestive",
+   "color": "#d98880",
+   "description": {
+    "en": "Muscular tube from pharynx to stomach, posterior to the trachea and left atrium, passing the diaphragm at T10.",
+    "th": "ท่อกล้ามเนื้อจากคอหอยถึงกระเพาะอาหาร อยู่หลังหลอดลมและหัวใจห้องบนซ้าย ผ่านกะบังลมที่ระดับ T10"
+   }
+  },
+  {
+   "id": 16,
+   "key": "trachea",
+   "name": {
+    "en": "Trachea",
+    "th": "หลอดลมใหญ่"
+   },
+   "system": "respiratory",
+   "color": "#48c9b0",
+   "description": {
+    "en": "Air-filled tube from the larynx (C6) to the carina (~T4/T5) supported by C-shaped cartilage rings.",
+    "th": "ท่ออากาศจากกล่องเสียง (C6) ถึงจุดแยก carina (~T4/T5) มีกระดูกอ่อนรูปตัว C ค้ำไว้"
+   }
+  },
+  {
+   "id": 17,
+   "key": "thyroid_gland",
+   "name": {
+    "en": "Thyroid gland",
+    "th": "ต่อมไทรอยด์"
+   },
+   "system": "endocrine",
+   "color": "#c39bd3",
+   "description": {
+    "en": "Butterfly-shaped gland anterior to the trachea at C5–T1; hyperdense on CT because it contains iodine.",
+    "th": "ต่อมรูปผีเสื้ออยู่หน้าหลอดลมระดับ C5–T1 มีความหนาแน่นสูงใน CT เพราะมีไอโอดีน"
+   }
+  },
+  {
+   "id": 18,
+   "key": "small_bowel",
+   "name": {
+    "en": "Small bowel",
+    "th": "ลำไส้เล็ก (เจจูนัม/ไอเลียม)"
+   },
+   "system": "digestive",
+   "color": "#f5b7b1",
+   "description": {
+    "en": "Jejunum and ileum: ~6 m of mobile bowel on a mesentery, mostly central and left (jejunum) / right lower (ileum) abdomen.",
+    "th": "เจจูนัมและไอเลียม ยาวประมาณ 6 เมตร แขวนด้วยเยื่อแขวนลำไส้ อยู่กลางท้องและซ้าย (เจจูนัม) / ขวาล่าง (ไอเลียม)"
+   }
+  },
+  {
+   "id": 19,
+   "key": "duodenum",
+   "name": {
+    "en": "Duodenum",
+    "th": "ลำไส้เล็กส่วนต้น"
+   },
+   "system": "digestive",
+   "color": "#f0b27a",
+   "description": {
+    "en": "C-shaped first part of the small bowel (~25 cm), mostly retroperitoneal, curving around the pancreatic head.",
+    "th": "ส่วนแรกของลำไส้เล็กรูปตัว C ยาวราว 25 ซม. ส่วนใหญ่อยู่หลังเยื่อบุช่องท้อง โค้งรอบหัวตับอ่อน"
+   }
+  },
+  {
+   "id": 20,
+   "key": "colon",
+   "name": {
+    "en": "Colon",
+    "th": "ลำไส้ใหญ่"
+   },
+   "system": "digestive",
+   "color": "#c0a36e",
+   "description": {
+    "en": "Large bowel framing the abdomen: caecum, ascending, transverse, descending and sigmoid colon; contains gas and stool.",
+    "th": "ลำไส้ใหญ่ล้อมรอบช่องท้อง ได้แก่ ซีกัม ขาขึ้น ขวาง ขาลง และซิกมอยด์ ภายในมีลมและอุจจาระ"
+   }
+  },
+  {
+   "id": 21,
+   "key": "urinary_bladder",
+   "name": {
+    "en": "Urinary bladder",
+    "th": "กระเพาะปัสสาวะ"
+   },
+   "system": "urogenital",
+   "color": "#f9e79f",
+   "description": {
+    "en": "Hollow muscular reservoir in the pelvis behind the pubic symphysis; fluid density when distended.",
+    "th": "ถุงกล้ามเนื้อกลวงในเชิงกรานหลังกระดูกหัวหน่าว เมื่อขยายจะมีความหนาแน่นเท่าน้ำ"
+   }
+  },
+  {
+   "id": 22,
+   "key": "prostate",
+   "name": {
+    "en": "Prostate",
+    "th": "ต่อมลูกหมาก"
+   },
+   "system": "urogenital",
+   "color": "#bb8fce",
+   "description": {
+    "en": "Walnut-sized gland below the male bladder surrounding the proximal urethra.",
+    "th": "ต่อมขนาดเท่าลูกวอลนัทอยู่ใต้กระเพาะปัสสาวะเพศชาย ล้อมรอบท่อปัสสาวะส่วนต้น"
+   }
+  },
+  {
+   "id": 23,
+   "key": "kidney_cyst_left",
+   "name": {
+    "en": "Left kidney cyst",
+    "th": "ถุงน้ำที่ไตซ้าย"
+   },
+   "system": "urogenital",
+   "color": "#f7dc6f",
+   "description": {
+    "en": "Fluid-filled renal cyst (finding, not normal anatomy); water density ~0–20 HU.",
+    "th": "ถุงน้ำในไต (เป็นสิ่งตรวจพบ ไม่ใช่กายวิภาคปกติ) ความหนาแน่นเท่าน้ำประมาณ 0–20 HU"
+   }
+  },
+  {
+   "id": 24,
+   "key": "kidney_cyst_right",
+   "name": {
+    "en": "Right kidney cyst",
+    "th": "ถุงน้ำที่ไตขวา"
+   },
+   "system": "urogenital",
+   "color": "#f4d03f",
+   "description": {
+    "en": "Fluid-filled renal cyst (finding, not normal anatomy); water density ~0–20 HU.",
+    "th": "ถุงน้ำในไต (เป็นสิ่งตรวจพบ ไม่ใช่กายวิภาคปกติ) ความหนาแน่นเท่าน้ำประมาณ 0–20 HU"
+   }
+  },
+  {
+   "id": 25,
+   "key": "sacrum",
+   "name": {
+    "en": "Sacrum",
+    "th": "กระดูกกระเบนเหน็บ"
+   },
+   "system": "skeletal",
+   "color": "#e6d3a3",
+   "description": {
+    "en": "Triangular bone of five fused sacral vertebrae forming the posterior pelvic wall; articulates with the ilia (SI joints).",
+    "th": "กระดูกรูปสามเหลี่ยมจากกระดูกสันหลังส่วนกระเบนเหน็บ 5 ชิ้นเชื่อมกัน เป็นผนังหลังของเชิงกราน ต่อกับกระดูกปีกสะโพก (ข้อต่อ SI)"
+   }
+  },
+  {
+   "id": 26,
+   "key": "vertebrae_S1",
+   "name": {
+    "en": "S1 vertebra",
+    "th": "กระดูกสันหลัง S1"
+   },
+   "system": "skeletal",
+   "color": "#efe0b9",
+   "description": {
+    "en": "First sacral segment; its superior endplate forms the lumbosacral junction with L5.",
+    "th": "ปล้องแรกของกระดูกกระเบนเหน็บ ผิวบนต่อกับ L5 เป็นรอยต่อเอว-กระเบนเหน็บ"
+   }
+  },
+  {
+   "id": 27,
+   "key": "vertebrae_L5",
+   "name": {
+    "en": "L5 vertebra",
+    "th": "กระดูกสันหลัง L5"
+   },
+   "system": "skeletal",
+   "color": "#f3e5c0",
+   "description": {
+    "en": "Lumbar vertebra L5.",
+    "th": "กระดูกสันหลังส่วนเอวชิ้น L5"
+   }
+  },
+  {
+   "id": 28,
+   "key": "vertebrae_L4",
+   "name": {
+    "en": "L4 vertebra",
+    "th": "กระดูกสันหลัง L4"
+   },
+   "system": "skeletal",
+   "color": "#f2e3bd",
+   "description": {
+    "en": "Lumbar vertebra L4. Iliac crests (supracristal plane) and aortic bifurcation lie near L4.",
+    "th": "กระดูกสันหลังส่วนเอวชิ้น L4 ยอดกระดูกปีกสะโพกและจุดแยกของหลอดเลือดแดงใหญ่อยู่ใกล้ระดับ L4"
+   }
+  },
+  {
+   "id": 29,
+   "key": "vertebrae_L3",
+   "name": {
+    "en": "L3 vertebra",
+    "th": "กระดูกสันหลัง L3"
+   },
+   "system": "skeletal",
+   "color": "#f0e1bb",
+   "description": {
+    "en": "Lumbar vertebra L3.",
+    "th": "กระดูกสันหลังส่วนเอวชิ้น L3"
+   }
+  },
+  {
+   "id": 30,
+   "key": "vertebrae_L2",
+   "name": {
+    "en": "L2 vertebra",
+    "th": "กระดูกสันหลัง L2"
+   },
+   "system": "skeletal",
+   "color": "#efdfb8",
+   "description": {
+    "en": "Lumbar vertebra L2.",
+    "th": "กระดูกสันหลังส่วนเอวชิ้น L2"
+   }
+  },
+  {
+   "id": 31,
+   "key": "vertebrae_L1",
+   "name": {
+    "en": "L1 vertebra",
+    "th": "กระดูกสันหลัง L1"
+   },
+   "system": "skeletal",
+   "color": "#eedcb5",
+   "description": {
+    "en": "Lumbar vertebra L1. Landmark level: conus medullaris tip, transpyloric plane, renal hila and pancreatic neck lie near L1.",
+    "th": "กระดูกสันหลังส่วนเอวชิ้น L1 ระดับสำคัญ: ปลายไขสันหลัง (conus) ระนาบทรานส์ไพลอริก ขั้วไต และคอตับอ่อนอยู่ใกล้ระดับ L1"
+   }
+  },
+  {
+   "id": 32,
+   "key": "vertebrae_T12",
+   "name": {
+    "en": "T12 vertebra",
+    "th": "กระดูกสันหลัง T12"
+   },
+   "system": "skeletal",
+   "color": "#ecdab3",
+   "description": {
+    "en": "Thoracic vertebra T12. Last thoracic vertebra; carries rib 12; aortic hiatus of the diaphragm.",
+    "th": "กระดูกสันหลังส่วนอกชิ้น T12 กระดูกสันหลังอกชิ้นสุดท้าย รับซี่โครงที่ 12 เป็นระดับช่องผ่านหลอดเลือดแดงใหญ่ของกะบังลม"
+   }
+  },
+  {
+   "id": 33,
+   "key": "vertebrae_T11",
+   "name": {
+    "en": "T11 vertebra",
+    "th": "กระดูกสันหลัง T11"
+   },
+   "system": "skeletal",
+   "color": "#ebd8b0",
+   "description": {
+    "en": "Thoracic vertebra T11.",
+    "th": "กระดูกสันหลังส่วนอกชิ้น T11"
+   }
+  },
+  {
+   "id": 34,
+   "key": "vertebrae_T10",
+   "name": {
+    "en": "T10 vertebra",
+    "th": "กระดูกสันหลัง T10"
+   },
+   "system": "skeletal",
+   "color": "#ead6ad",
+   "description": {
+    "en": "Thoracic vertebra T10. Oesophageal hiatus of the diaphragm at about T10.",
+    "th": "กระดูกสันหลังส่วนอกชิ้น T10 ช่องผ่านหลอดอาหารของกะบังลมอยู่ประมาณระดับ T10"
+   }
+  },
+  {
+   "id": 35,
+   "key": "vertebrae_T9",
+   "name": {
+    "en": "T9 vertebra",
+    "th": "กระดูกสันหลัง T9"
+   },
+   "system": "skeletal",
+   "color": "#e8d4ab",
+   "description": {
+    "en": "Thoracic vertebra T9.",
+    "th": "กระดูกสันหลังส่วนอกชิ้น T9"
+   }
+  },
+  {
+   "id": 36,
+   "key": "vertebrae_T8",
+   "name": {
+    "en": "T8 vertebra",
+    "th": "กระดูกสันหลัง T8"
+   },
+   "system": "skeletal",
+   "color": "#e7d2a8",
+   "description": {
+    "en": "Thoracic vertebra T8. IVC passes the diaphragm (caval opening) at about T8.",
+    "th": "กระดูกสันหลังส่วนอกชิ้น T8 หลอดเลือดดำใหญ่ส่วนล่างผ่านกะบังลมที่ประมาณระดับ T8"
+   }
+  },
+  {
+   "id": 37,
+   "key": "vertebrae_T7",
+   "name": {
+    "en": "T7 vertebra",
+    "th": "กระดูกสันหลัง T7"
+   },
+   "system": "skeletal",
+   "color": "#e6d0a5",
+   "description": {
+    "en": "Thoracic vertebra T7.",
+    "th": "กระดูกสันหลังส่วนอกชิ้น T7"
+   }
+  },
+  {
+   "id": 38,
+   "key": "vertebrae_T6",
+   "name": {
+    "en": "T6 vertebra",
+    "th": "กระดูกสันหลัง T6"
+   },
+   "system": "skeletal",
+   "color": "#e4cea3",
+   "description": {
+    "en": "Thoracic vertebra T6.",
+    "th": "กระดูกสันหลังส่วนอกชิ้น T6"
+   }
+  },
+  {
+   "id": 39,
+   "key": "vertebrae_T5",
+   "name": {
+    "en": "T5 vertebra",
+    "th": "กระดูกสันหลัง T5"
+   },
+   "system": "skeletal",
+   "color": "#e3cba0",
+   "description": {
+    "en": "Thoracic vertebra T5.",
+    "th": "กระดูกสันหลังส่วนอกชิ้น T5"
+   }
+  },
+  {
+   "id": 40,
+   "key": "vertebrae_T4",
+   "name": {
+    "en": "T4 vertebra",
+    "th": "กระดูกสันหลัง T4"
+   },
+   "system": "skeletal",
+   "color": "#e1c99e",
+   "description": {
+    "en": "Thoracic vertebra T4. Sternal angle plane (T4/T5): carina, start/end of aortic arch.",
+    "th": "กระดูกสันหลังส่วนอกชิ้น T4 ระนาบมุมกระดูกอก (T4/T5): จุดแยกหลอดลม จุดเริ่ม/สิ้นสุดโค้งเอออร์ตา"
+   }
+  },
+  {
+   "id": 41,
+   "key": "vertebrae_T3",
+   "name": {
+    "en": "T3 vertebra",
+    "th": "กระดูกสันหลัง T3"
+   },
+   "system": "skeletal",
+   "color": "#e0c79b",
+   "description": {
+    "en": "Thoracic vertebra T3.",
+    "th": "กระดูกสันหลังส่วนอกชิ้น T3"
+   }
+  },
+  {
+   "id": 42,
+   "key": "vertebrae_T2",
+   "name": {
+    "en": "T2 vertebra",
+    "th": "กระดูกสันหลัง T2"
+   },
+   "system": "skeletal",
+   "color": "#dfc598",
+   "description": {
+    "en": "Thoracic vertebra T2.",
+    "th": "กระดูกสันหลังส่วนอกชิ้น T2"
+   }
+  },
+  {
+   "id": 43,
+   "key": "vertebrae_T1",
+   "name": {
+    "en": "T1 vertebra",
+    "th": "กระดูกสันหลัง T1"
+   },
+   "system": "skeletal",
+   "color": "#ddc396",
+   "description": {
+    "en": "Thoracic vertebra T1.",
+    "th": "กระดูกสันหลังส่วนอกชิ้น T1"
+   }
+  },
+  {
+   "id": 44,
+   "key": "vertebrae_C7",
+   "name": {
+    "en": "C7 vertebra",
+    "th": "กระดูกสันหลัง C7"
+   },
+   "system": "skeletal",
+   "color": "#dcc193",
+   "description": {
+    "en": "Cervical vertebra C7. Vertebra prominens – most prominent spinous process at the base of the neck.",
+    "th": "กระดูกสันหลังส่วนคอชิ้น C7 กระดูกสันหลังที่มีปุ่มหนามเด่นที่สุดที่ฐานคอ"
+   }
+  },
+  {
+   "id": 45,
+   "key": "vertebrae_C6",
+   "name": {
+    "en": "C6 vertebra",
+    "th": "กระดูกสันหลัง C6"
+   },
+   "system": "skeletal",
+   "color": "#dbbf90",
+   "description": {
+    "en": "Cervical vertebra C6.",
+    "th": "กระดูกสันหลังส่วนคอชิ้น C6"
+   }
+  },
+  {
+   "id": 46,
+   "key": "vertebrae_C5",
+   "name": {
+    "en": "C5 vertebra",
+    "th": "กระดูกสันหลัง C5"
+   },
+   "system": "skeletal",
+   "color": "#d9bd8e",
+   "description": {
+    "en": "Cervical vertebra C5.",
+    "th": "กระดูกสันหลังส่วนคอชิ้น C5"
+   }
+  },
+  {
+   "id": 47,
+   "key": "vertebrae_C4",
+   "name": {
+    "en": "C4 vertebra",
+    "th": "กระดูกสันหลัง C4"
+   },
+   "system": "skeletal",
+   "color": "#d8ba8b",
+   "description": {
+    "en": "Cervical vertebra C4.",
+    "th": "กระดูกสันหลังส่วนคอชิ้น C4"
+   }
+  },
+  {
+   "id": 48,
+   "key": "vertebrae_C3",
+   "name": {
+    "en": "C3 vertebra",
+    "th": "กระดูกสันหลัง C3"
+   },
+   "system": "skeletal",
+   "color": "#d7b888",
+   "description": {
+    "en": "Cervical vertebra C3.",
+    "th": "กระดูกสันหลังส่วนคอชิ้น C3"
+   }
+  },
+  {
+   "id": 49,
+   "key": "vertebrae_C2",
+   "name": {
+    "en": "C2 vertebra",
+    "th": "กระดูกสันหลัง C2"
+   },
+   "system": "skeletal",
+   "color": "#d5b686",
+   "description": {
+    "en": "Cervical vertebra C2. Axis – has the dens (odontoid process) around which C1 rotates.",
+    "th": "กระดูกสันหลังส่วนคอชิ้น C2 Axis มีเดือย dens ให้ C1 หมุนรอบ"
+   }
+  },
+  {
+   "id": 50,
+   "key": "vertebrae_C1",
+   "name": {
+    "en": "C1 vertebra",
+    "th": "กระดูกสันหลัง C1"
+   },
+   "system": "skeletal",
+   "color": "#d4b483",
+   "description": {
+    "en": "Cervical vertebra C1. Atlas – ring-shaped, no vertebral body; supports the skull.",
+    "th": "กระดูกสันหลังส่วนคอชิ้น C1 Atlas เป็นวงแหวน ไม่มีตัวกระดูก รองรับกะโหลกศีรษะ"
+   }
+  },
+  {
+   "id": 51,
+   "key": "heart",
+   "name": {
+    "en": "Heart",
+    "th": "หัวใจ"
+   },
+   "system": "cardiovascular",
+   "color": "#c0392b",
+   "description": {
+    "en": "Four-chambered muscular pump in the middle mediastinum, enclosed by the pericardium.",
+    "th": "อวัยวะกล้ามเนื้อสูบฉีดเลือด 4 ห้อง อยู่ในช่องกลางทรวงอกส่วนกลาง หุ้มด้วยเยื่อหุ้มหัวใจ"
+   }
+  },
+  {
+   "id": 52,
+   "key": "aorta",
+   "name": {
+    "en": "Aorta",
+    "th": "หลอดเลือดแดงใหญ่เอออร์ตา"
+   },
+   "system": "cardiovascular",
+   "color": "#e74c3c",
+   "description": {
+    "en": "Main systemic artery: ascending aorta, arch, descending thoracic and abdominal aorta down to the bifurcation at L4.",
+    "th": "หลอดเลือดแดงหลักของร่างกาย: ส่วนขึ้น โค้ง ส่วนลงในอก และในช่องท้องจนแยกที่ระดับ L4"
+   }
+  },
+  {
+   "id": 53,
+   "key": "pulmonary_vein",
+   "name": {
+    "en": "Pulmonary veins",
+    "th": "หลอดเลือดดำปอด"
+   },
+   "system": "cardiovascular",
+   "color": "#a93226",
+   "description": {
+    "en": "Carry oxygenated blood from the lungs to the left atrium (usually four).",
+    "th": "นำเลือดแดงจากปอดกลับเข้าหัวใจห้องบนซ้าย (ปกติมี 4 เส้น)"
+   }
+  },
+  {
+   "id": 54,
+   "key": "brachiocephalic_trunk",
+   "name": {
+    "en": "Brachiocephalic trunk",
+    "th": "หลอดเลือดแดงแบรคิโอเซฟาลิก"
+   },
+   "system": "cardiovascular",
+   "color": "#ec7063",
+   "description": {
+    "en": "First branch of the aortic arch; divides into right subclavian and right common carotid arteries.",
+    "th": "แขนงแรกของโค้งเอออร์ตา แยกเป็นหลอดเลือดแดงใต้ไหปลาร้าขวาและแคโรติดร่วมขวา"
+   }
+  },
+  {
+   "id": 55,
+   "key": "subclavian_artery_right",
+   "name": {
+    "en": "Right subclavian artery",
+    "th": "หลอดเลือดแดงใต้ไหปลาร้าขวา"
+   },
+   "system": "cardiovascular",
+   "color": "#f1948a",
+   "description": {
+    "en": "Arises from the brachiocephalic trunk; supplies the right arm and gives the vertebral artery.",
+    "th": "แยกจากหลอดเลือดแดงแบรคิโอเซฟาลิก เลี้ยงแขนขวาและให้แขนงหลอดเลือดแดงเวอร์ทีบรัล"
+   }
+  },
+  {
+   "id": 56,
+   "key": "subclavian_artery_left",
+   "name": {
+    "en": "Left subclavian artery",
+    "th": "หลอดเลือดแดงใต้ไหปลาร้าซ้าย"
+   },
+   "system": "cardiovascular",
+   "color": "#f5b7b1",
+   "description": {
+    "en": "Third branch of the aortic arch; supplies the left arm.",
+    "th": "แขนงที่สามของโค้งเอออร์ตา เลี้ยงแขนซ้าย"
+   }
+  },
+  {
+   "id": 57,
+   "key": "common_carotid_artery_right",
+   "name": {
+    "en": "Right common carotid artery",
+    "th": "หลอดเลือดแดงแคโรติดร่วมขวา"
+   },
+   "system": "cardiovascular",
+   "color": "#cd6155",
+   "description": {
+    "en": "Arises from the brachiocephalic trunk; ascends the neck and bifurcates at C3–C4.",
+    "th": "แยกจากหลอดเลือดแดงแบรคิโอเซฟาลิก ขึ้นไปที่คอและแยกแขนงที่ระดับ C3–C4"
+   }
+  },
+  {
+   "id": 58,
+   "key": "common_carotid_artery_left",
+   "name": {
+    "en": "Left common carotid artery",
+    "th": "หลอดเลือดแดงแคโรติดร่วมซ้าย"
+   },
+   "system": "cardiovascular",
+   "color": "#d98880",
+   "description": {
+    "en": "Second branch of the aortic arch; ascends the neck in the carotid sheath.",
+    "th": "แขนงที่สองของโค้งเอออร์ตา ขึ้นไปที่คอในปลอกแคโรติด"
+   }
+  },
+  {
+   "id": 59,
+   "key": "brachiocephalic_vein_left",
+   "name": {
+    "en": "Left brachiocephalic vein",
+    "th": "หลอดเลือดดำแบรคิโอเซฟาลิกซ้าย"
+   },
+   "system": "cardiovascular",
+   "color": "#5b7db1",
+   "description": {
+    "en": "Crosses anterior to the arch branches to join the right one, forming the SVC.",
+    "th": "พาดผ่านด้านหน้าแขนงของโค้งเอออร์ตาไปรวมกับเส้นขวาเป็นหลอดเลือดดำใหญ่ส่วนบน"
+   }
+  },
+  {
+   "id": 60,
+   "key": "brachiocephalic_vein_right",
+   "name": {
+    "en": "Right brachiocephalic vein",
+    "th": "หลอดเลือดดำแบรคิโอเซฟาลิกขวา"
+   },
+   "system": "cardiovascular",
+   "color": "#6c8ebf",
+   "description": {
+    "en": "Short vertical vein formed by the right internal jugular and subclavian veins.",
+    "th": "หลอดเลือดดำสั้นแนวตั้ง เกิดจากหลอดเลือดดำจูกูลาร์ภายในและใต้ไหปลาร้าขวารวมกัน"
+   }
+  },
+  {
+   "id": 61,
+   "key": "atrial_appendage_left",
+   "name": {
+    "en": "Left atrial appendage",
+    "th": "ติ่งหัวใจห้องบนซ้าย"
+   },
+   "system": "cardiovascular",
+   "color": "#922b21",
+   "description": {
+    "en": "Ear-shaped pouch of the left atrium; common site of thrombus in atrial fibrillation.",
+    "th": "ถุงรูปหูของหัวใจห้องบนซ้าย เป็นตำแหน่งที่พบลิ่มเลือดบ่อยในภาวะหัวใจห้องบนสั่นพลิ้ว"
+   }
+  },
+  {
+   "id": 62,
+   "key": "superior_vena_cava",
+   "name": {
+    "en": "Superior vena cava",
+    "th": "หลอดเลือดดำใหญ่ส่วนบน"
+   },
+   "system": "cardiovascular",
+   "color": "#3e64a8",
+   "description": {
+    "en": "Returns blood from head, neck and arms to the right atrium; right of the ascending aorta.",
+    "th": "นำเลือดจากศีรษะ คอ และแขนกลับสู่หัวใจห้องบนขวา อยู่ด้านขวาของเอออร์ตาส่วนขึ้น"
+   }
+  },
+  {
+   "id": 63,
+   "key": "inferior_vena_cava",
+   "name": {
+    "en": "Inferior vena cava",
+    "th": "หลอดเลือดดำใหญ่ส่วนล่าง"
+   },
+   "system": "cardiovascular",
+   "color": "#2e4f8f",
+   "description": {
+    "en": "Largest vein; runs right of the aorta, behind the liver, to the right atrium.",
+    "th": "หลอดเลือดดำที่ใหญ่ที่สุด อยู่ขวาของเอออร์ตา ผ่านหลังตับไปหัวใจห้องบนขวา"
+   }
+  },
+  {
+   "id": 64,
+   "key": "portal_vein_and_splenic_vein",
+   "name": {
+    "en": "Portal & splenic vein",
+    "th": "หลอดเลือดดำพอร์ทัลและม้าม"
+   },
+   "system": "cardiovascular",
+   "color": "#7d3c98",
+   "description": {
+    "en": "Splenic vein runs behind the pancreas and joins the SMV behind the pancreatic neck to form the portal vein to the liver.",
+    "th": "หลอดเลือดดำม้ามวิ่งหลังตับอ่อนแล้วรวมกับ SMV หลังคอตับอ่อนเป็นหลอดเลือดดำพอร์ทัลเข้าตับ"
+   }
+  },
+  {
+   "id": 65,
+   "key": "iliac_artery_left",
+   "name": {
+    "en": "Left common iliac artery",
+    "th": "หลอดเลือดแดงอิเลียกซ้าย"
+   },
+   "system": "cardiovascular",
+   "color": "#e6705a",
+   "description": {
+    "en": "Terminal branch of the aorta supplying the pelvis and left leg.",
+    "th": "แขนงปลายของเอออร์ตา เลี้ยงเชิงกรานและขาซ้าย"
+   }
+  },
+  {
+   "id": 66,
+   "key": "iliac_artery_right",
+   "name": {
+    "en": "Right common iliac artery",
+    "th": "หลอดเลือดแดงอิเลียกขวา"
+   },
+   "system": "cardiovascular",
+   "color": "#e65a4a",
+   "description": {
+    "en": "Terminal branch of the aorta supplying the pelvis and right leg.",
+    "th": "แขนงปลายของเอออร์ตา เลี้ยงเชิงกรานและขาขวา"
+   }
+  },
+  {
+   "id": 67,
+   "key": "iliac_vena_left",
+   "name": {
+    "en": "Left common iliac vein",
+    "th": "หลอดเลือดดำอิเลียกซ้าย"
+   },
+   "system": "cardiovascular",
+   "color": "#4a6fb5",
+   "description": {
+    "en": "Drains the left leg and pelvis; joins the right to form the IVC at L5.",
+    "th": "รับเลือดจากขาซ้ายและเชิงกราน รวมกับเส้นขวาเป็น IVC ที่ระดับ L5"
+   }
+  },
+  {
+   "id": 68,
+   "key": "iliac_vena_right",
+   "name": {
+    "en": "Right common iliac vein",
+    "th": "หลอดเลือดดำอิเลียกขวา"
+   },
+   "system": "cardiovascular",
+   "color": "#3d5fa0",
+   "description": {
+    "en": "Drains the right leg and pelvis; joins the left to form the IVC at L5.",
+    "th": "รับเลือดจากขาขวาและเชิงกราน รวมกับเส้นซ้ายเป็น IVC ที่ระดับ L5"
+   }
+  },
+  {
+   "id": 69,
+   "key": "humerus_left",
+   "name": {
+    "en": "Left humerus",
+    "th": "กระดูกต้นแขนซ้าย"
+   },
+   "system": "skeletal",
+   "color": "#e8dcc2",
+   "description": {
+    "en": "Long bone of the upper arm.",
+    "th": "กระดูกยาวของต้นแขน"
+   }
+  },
+  {
+   "id": 70,
+   "key": "humerus_right",
+   "name": {
+    "en": "Right humerus",
+    "th": "กระดูกต้นแขนขวา"
+   },
+   "system": "skeletal",
+   "color": "#e0d2b4",
+   "description": {
+    "en": "Long bone of the upper arm.",
+    "th": "กระดูกยาวของต้นแขน"
+   }
+  },
+  {
+   "id": 71,
+   "key": "scapula_left",
+   "name": {
+    "en": "Left scapula",
+    "th": "กระดูกสะบักซ้าย"
+   },
+   "system": "skeletal",
+   "color": "#d8c7a0",
+   "description": {
+    "en": "Flat triangular shoulder-blade bone on the posterior chest wall.",
+    "th": "กระดูกแบนรูปสามเหลี่ยมบนผนังทรวงอกด้านหลัง"
+   }
+  },
+  {
+   "id": 72,
+   "key": "scapula_right",
+   "name": {
+    "en": "Right scapula",
+    "th": "กระดูกสะบักขวา"
+   },
+   "system": "skeletal",
+   "color": "#d2bf95",
+   "description": {
+    "en": "Flat triangular shoulder-blade bone on the posterior chest wall.",
+    "th": "กระดูกแบนรูปสามเหลี่ยมบนผนังทรวงอกด้านหลัง"
+   }
+  },
+  {
+   "id": 73,
+   "key": "clavicula_left",
+   "name": {
+    "en": "Left clavicle",
+    "th": "กระดูกไหปลาร้าซ้าย"
+   },
+   "system": "skeletal",
+   "color": "#e5d5a8",
+   "description": {
+    "en": "S-shaped strut between the sternum and the acromion.",
+    "th": "กระดูกรูปตัว S ค้ำระหว่างกระดูกอกกับปุ่มอะโครเมียน"
+   }
+  },
+  {
+   "id": 74,
+   "key": "clavicula_right",
+   "name": {
+    "en": "Right clavicle",
+    "th": "กระดูกไหปลาร้าขวา"
+   },
+   "system": "skeletal",
+   "color": "#dccb9b",
+   "description": {
+    "en": "S-shaped strut between the sternum and the acromion.",
+    "th": "กระดูกรูปตัว S ค้ำระหว่างกระดูกอกกับปุ่มอะโครเมียน"
+   }
+  },
+  {
+   "id": 75,
+   "key": "femur_left",
+   "name": {
+    "en": "Left femur",
+    "th": "กระดูกต้นขาซ้าย"
+   },
+   "system": "skeletal",
+   "color": "#eadfc8",
+   "description": {
+    "en": "Longest bone; head articulates with the acetabulum at the hip.",
+    "th": "กระดูกที่ยาวที่สุด หัวกระดูกต่อกับเบ้าสะโพก"
+   }
+  },
+  {
+   "id": 76,
+   "key": "femur_right",
+   "name": {
+    "en": "Right femur",
+    "th": "กระดูกต้นขาขวา"
+   },
+   "system": "skeletal",
+   "color": "#e3d6bb",
+   "description": {
+    "en": "Longest bone; head articulates with the acetabulum at the hip.",
+    "th": "กระดูกที่ยาวที่สุด หัวกระดูกต่อกับเบ้าสะโพก"
+   }
+  },
+  {
+   "id": 77,
+   "key": "hip_left",
+   "name": {
+    "en": "Left hip bone",
+    "th": "กระดูกสะโพกซ้าย"
+   },
+   "system": "skeletal",
+   "color": "#dcc9a3",
+   "description": {
+    "en": "Os coxae: fused ilium, ischium and pubis.",
+    "th": "กระดูกสะโพก (os coxae) เกิดจากกระดูกปีกสะโพก กระดูกก้นกบนั่ง และกระดูกหัวหน่าวเชื่อมกัน"
+   }
+  },
+  {
+   "id": 78,
+   "key": "hip_right",
+   "name": {
+    "en": "Right hip bone",
+    "th": "กระดูกสะโพกขวา"
+   },
+   "system": "skeletal",
+   "color": "#d5c096",
+   "description": {
+    "en": "Os coxae: fused ilium, ischium and pubis.",
+    "th": "กระดูกสะโพก (os coxae) เกิดจากกระดูกปีกสะโพก กระดูกก้นกบนั่ง และกระดูกหัวหน่าวเชื่อมกัน"
+   }
+  },
+  {
+   "id": 79,
+   "key": "spinal_cord",
+   "name": {
+    "en": "Spinal cord",
+    "th": "ไขสันหลัง"
+   },
+   "system": "nervous",
+   "color": "#f7c873",
+   "description": {
+    "en": "Central nervous tissue inside the vertebral canal, ending as the conus medullaris near L1–L2.",
+    "th": "เนื้อเยื่อประสาทส่วนกลางในช่องกระดูกสันหลัง สิ้นสุดเป็นโคนัสเมดัลลาริสที่ระดับ L1–L2"
+   }
+  },
+  {
+   "id": 80,
+   "key": "gluteus_maximus_left",
+   "name": {
+    "en": "Left gluteus maximus",
+    "th": "กล้ามเนื้อก้นมัดใหญ่ซ้าย"
+   },
+   "system": "muscular",
+   "color": "#b03a48",
+   "description": {
+    "en": "Largest buttock muscle; extends and laterally rotates the hip.",
+    "th": "กล้ามเนื้อก้นที่ใหญ่ที่สุด เหยียดและหมุนสะโพกออกด้านนอก"
+   }
+  },
+  {
+   "id": 81,
+   "key": "gluteus_maximus_right",
+   "name": {
+    "en": "Right gluteus maximus",
+    "th": "กล้ามเนื้อก้นมัดใหญ่ขวา"
+   },
+   "system": "muscular",
+   "color": "#a83242",
+   "description": {
+    "en": "Largest buttock muscle; extends and laterally rotates the hip.",
+    "th": "กล้ามเนื้อก้นที่ใหญ่ที่สุด เหยียดและหมุนสะโพกออกด้านนอก"
+   }
+  },
+  {
+   "id": 82,
+   "key": "gluteus_medius_left",
+   "name": {
+    "en": "Left gluteus medius",
+    "th": "กล้ามเนื้อก้นมัดกลางซ้าย"
+   },
+   "system": "muscular",
+   "color": "#c25b5b",
+   "description": {
+    "en": "Hip abductor; stabilises the pelvis when walking.",
+    "th": "กางสะโพก ช่วยทรงตัวเชิงกรานขณะเดิน"
+   }
+  },
+  {
+   "id": 83,
+   "key": "gluteus_medius_right",
+   "name": {
+    "en": "Right gluteus medius",
+    "th": "กล้ามเนื้อก้นมัดกลางขวา"
+   },
+   "system": "muscular",
+   "color": "#b95252",
+   "description": {
+    "en": "Hip abductor; stabilises the pelvis when walking.",
+    "th": "กางสะโพก ช่วยทรงตัวเชิงกรานขณะเดิน"
+   }
+  },
+  {
+   "id": 84,
+   "key": "gluteus_minimus_left",
+   "name": {
+    "en": "Left gluteus minimus",
+    "th": "กล้ามเนื้อก้นมัดเล็กซ้าย"
+   },
+   "system": "muscular",
+   "color": "#d47a6a",
+   "description": {
+    "en": "Deepest gluteal muscle; hip abductor and medial rotator.",
+    "th": "กล้ามเนื้อก้นชั้นลึกที่สุด กางและหมุนสะโพกเข้าด้านใน"
+   }
+  },
+  {
+   "id": 85,
+   "key": "gluteus_minimus_right",
+   "name": {
+    "en": "Right gluteus minimus",
+    "th": "กล้ามเนื้อก้นมัดเล็กขวา"
+   },
+   "system": "muscular",
+   "color": "#cc7062",
+   "description": {
+    "en": "Deepest gluteal muscle; hip abductor and medial rotator.",
+    "th": "กล้ามเนื้อก้นชั้นลึกที่สุด กางและหมุนสะโพกเข้าด้านใน"
+   }
+  },
+  {
+   "id": 86,
+   "key": "autochthon_left",
+   "name": {
+    "en": "Left erector spinae (autochthonous)",
+    "th": "กล้ามเนื้อหลังแท้ซ้าย"
+   },
+   "system": "muscular",
+   "color": "#a0522d",
+   "description": {
+    "en": "Deep back muscles alongside the spine; extend and stabilise the vertebral column.",
+    "th": "กล้ามเนื้อหลังชั้นลึกขนานกระดูกสันหลัง ทำหน้าที่เหยียดและพยุงกระดูกสันหลัง"
+   }
+  },
+  {
+   "id": 87,
+   "key": "autochthon_right",
+   "name": {
+    "en": "Right erector spinae (autochthonous)",
+    "th": "กล้ามเนื้อหลังแท้ขวา"
+   },
+   "system": "muscular",
+   "color": "#96492a",
+   "description": {
+    "en": "Deep back muscles alongside the spine; extend and stabilise the vertebral column.",
+    "th": "กล้ามเนื้อหลังชั้นลึกขนานกระดูกสันหลัง ทำหน้าที่เหยียดและพยุงกระดูกสันหลัง"
+   }
+  },
+  {
+   "id": 88,
+   "key": "iliopsoas_left",
+   "name": {
+    "en": "Left iliopsoas",
+    "th": "กล้ามเนื้ออิลิโอโซแอสซ้าย"
+   },
+   "system": "muscular",
+   "color": "#cd5c5c",
+   "description": {
+    "en": "Psoas major + iliacus: main hip flexor, running beside the lumbar spine to the lesser trochanter.",
+    "th": "กล้ามเนื้อโซแอสเมเจอร์รวมอิลิแอคัส งอสะโพกหลัก วิ่งข้างกระดูกสันหลังเอวไปเกาะที่ปุ่ม lesser trochanter"
+   }
+  },
+  {
+   "id": 89,
+   "key": "iliopsoas_right",
+   "name": {
+    "en": "Right iliopsoas",
+    "th": "กล้ามเนื้ออิลิโอโซแอสขวา"
+   },
+   "system": "muscular",
+   "color": "#c45252",
+   "description": {
+    "en": "Psoas major + iliacus: main hip flexor, running beside the lumbar spine to the lesser trochanter.",
+    "th": "กล้ามเนื้อโซแอสเมเจอร์รวมอิลิแอคัส งอสะโพกหลัก วิ่งข้างกระดูกสันหลังเอวไปเกาะที่ปุ่ม lesser trochanter"
+   }
+  },
+  {
+   "id": 90,
+   "key": "brain",
+   "name": {
+    "en": "Brain",
+    "th": "สมอง"
+   },
+   "system": "nervous",
+   "color": "#f5cba7",
+   "description": {
+    "en": "Cerebrum, cerebellum and brainstem within the cranial cavity.",
+    "th": "สมองใหญ่ สมองน้อย และก้านสมองภายในโพรงกะโหลก"
+   }
+  },
+  {
+   "id": 91,
+   "key": "skull",
+   "name": {
+    "en": "Skull",
+    "th": "กะโหลกศีรษะ"
+   },
+   "system": "skeletal",
+   "color": "#f0e6d2",
+   "description": {
+    "en": "Cranial and facial bones protecting the brain.",
+    "th": "กระดูกกะโหลกและใบหน้าที่ปกป้องสมอง"
+   }
+  },
+  {
+   "id": 92,
+   "key": "rib_left_1",
+   "name": {
+    "en": "Left rib 1",
+    "th": "ซี่โครงซ้ายซี่ที่ 1"
+   },
+   "system": "skeletal",
+   "color": "#f6e7c1",
+   "description": {
+    "en": "1st left rib – true rib (attaches to the sternum via its own costal cartilage).",
+    "th": "ซี่โครงซ้ายซี่ที่ 1 – ซี่โครงแท้ (ต่อกับกระดูกอกด้วยกระดูกอ่อนของตัวเอง)"
+   }
+  },
+  {
+   "id": 93,
+   "key": "rib_left_2",
+   "name": {
+    "en": "Left rib 2",
+    "th": "ซี่โครงซ้ายซี่ที่ 2"
+   },
+   "system": "skeletal",
+   "color": "#f2e1b9",
+   "description": {
+    "en": "2nd left rib – true rib (attaches to the sternum via its own costal cartilage).",
+    "th": "ซี่โครงซ้ายซี่ที่ 2 – ซี่โครงแท้ (ต่อกับกระดูกอกด้วยกระดูกอ่อนของตัวเอง)"
+   }
+  },
+  {
+   "id": 94,
+   "key": "rib_left_3",
+   "name": {
+    "en": "Left rib 3",
+    "th": "ซี่โครงซ้ายซี่ที่ 3"
+   },
+   "system": "skeletal",
+   "color": "#eedcb2",
+   "description": {
+    "en": "3rd left rib – true rib (attaches to the sternum via its own costal cartilage).",
+    "th": "ซี่โครงซ้ายซี่ที่ 3 – ซี่โครงแท้ (ต่อกับกระดูกอกด้วยกระดูกอ่อนของตัวเอง)"
+   }
+  },
+  {
+   "id": 95,
+   "key": "rib_left_4",
+   "name": {
+    "en": "Left rib 4",
+    "th": "ซี่โครงซ้ายซี่ที่ 4"
+   },
+   "system": "skeletal",
+   "color": "#ead6aa",
+   "description": {
+    "en": "4th left rib – true rib (attaches to the sternum via its own costal cartilage).",
+    "th": "ซี่โครงซ้ายซี่ที่ 4 – ซี่โครงแท้ (ต่อกับกระดูกอกด้วยกระดูกอ่อนของตัวเอง)"
+   }
+  },
+  {
+   "id": 96,
+   "key": "rib_left_5",
+   "name": {
+    "en": "Left rib 5",
+    "th": "ซี่โครงซ้ายซี่ที่ 5"
+   },
+   "system": "skeletal",
+   "color": "#e6d0a3",
+   "description": {
+    "en": "5th left rib – true rib (attaches to the sternum via its own costal cartilage).",
+    "th": "ซี่โครงซ้ายซี่ที่ 5 – ซี่โครงแท้ (ต่อกับกระดูกอกด้วยกระดูกอ่อนของตัวเอง)"
+   }
+  },
+  {
+   "id": 97,
+   "key": "rib_left_6",
+   "name": {
+    "en": "Left rib 6",
+    "th": "ซี่โครงซ้ายซี่ที่ 6"
+   },
+   "system": "skeletal",
+   "color": "#e2cb9b",
+   "description": {
+    "en": "6th left rib – true rib (attaches to the sternum via its own costal cartilage).",
+    "th": "ซี่โครงซ้ายซี่ที่ 6 – ซี่โครงแท้ (ต่อกับกระดูกอกด้วยกระดูกอ่อนของตัวเอง)"
+   }
+  },
+  {
+   "id": 98,
+   "key": "rib_left_7",
+   "name": {
+    "en": "Left rib 7",
+    "th": "ซี่โครงซ้ายซี่ที่ 7"
+   },
+   "system": "skeletal",
+   "color": "#ddc594",
+   "description": {
+    "en": "7th left rib – true rib (attaches to the sternum via its own costal cartilage).",
+    "th": "ซี่โครงซ้ายซี่ที่ 7 – ซี่โครงแท้ (ต่อกับกระดูกอกด้วยกระดูกอ่อนของตัวเอง)"
+   }
+  },
+  {
+   "id": 99,
+   "key": "rib_left_8",
+   "name": {
+    "en": "Left rib 8",
+    "th": "ซี่โครงซ้ายซี่ที่ 8"
+   },
+   "system": "skeletal",
+   "color": "#d9c08c",
+   "description": {
+    "en": "8th left rib – false rib (cartilage joins the costal margin).",
+    "th": "ซี่โครงซ้ายซี่ที่ 8 – ซี่โครงเทียม (กระดูกอ่อนไปรวมที่ขอบซี่โครง)"
+   }
+  },
+  {
+   "id": 100,
+   "key": "rib_left_9",
+   "name": {
+    "en": "Left rib 9",
+    "th": "ซี่โครงซ้ายซี่ที่ 9"
+   },
+   "system": "skeletal",
+   "color": "#d5ba85",
+   "description": {
+    "en": "9th left rib – false rib (cartilage joins the costal margin).",
+    "th": "ซี่โครงซ้ายซี่ที่ 9 – ซี่โครงเทียม (กระดูกอ่อนไปรวมที่ขอบซี่โครง)"
+   }
+  },
+  {
+   "id": 101,
+   "key": "rib_left_10",
+   "name": {
+    "en": "Left rib 10",
+    "th": "ซี่โครงซ้ายซี่ที่ 10"
+   },
+   "system": "skeletal",
+   "color": "#d1b47d",
+   "description": {
+    "en": "10th left rib – false rib (cartilage joins the costal margin).",
+    "th": "ซี่โครงซ้ายซี่ที่ 10 – ซี่โครงเทียม (กระดูกอ่อนไปรวมที่ขอบซี่โครง)"
+   }
+  },
+  {
+   "id": 102,
+   "key": "rib_left_11",
+   "name": {
+    "en": "Left rib 11",
+    "th": "ซี่โครงซ้ายซี่ที่ 11"
+   },
+   "system": "skeletal",
+   "color": "#cdaf76",
+   "description": {
+    "en": "11th left rib – floating rib (no anterior attachment).",
+    "th": "ซี่โครงซ้ายซี่ที่ 11 – ซี่โครงลอย (ไม่มีจุดเกาะด้านหน้า)"
+   }
+  },
+  {
+   "id": 103,
+   "key": "rib_left_12",
+   "name": {
+    "en": "Left rib 12",
+    "th": "ซี่โครงซ้ายซี่ที่ 12"
+   },
+   "system": "skeletal",
+   "color": "#c9a96e",
+   "description": {
+    "en": "12th left rib – floating rib (no anterior attachment).",
+    "th": "ซี่โครงซ้ายซี่ที่ 12 – ซี่โครงลอย (ไม่มีจุดเกาะด้านหน้า)"
+   }
+  },
+  {
+   "id": 104,
+   "key": "rib_right_1",
+   "name": {
+    "en": "Right rib 1",
+    "th": "ซี่โครงขวาซี่ที่ 1"
+   },
+   "system": "skeletal",
+   "color": "#efe3c8",
+   "description": {
+    "en": "1st right rib – true rib (attaches to the sternum via its own costal cartilage).",
+    "th": "ซี่โครงขวาซี่ที่ 1 – ซี่โครงแท้ (ต่อกับกระดูกอกด้วยกระดูกอ่อนของตัวเอง)"
+   }
+  },
+  {
+   "id": 105,
+   "key": "rib_right_2",
+   "name": {
+    "en": "Right rib 2",
+    "th": "ซี่โครงขวาซี่ที่ 2"
+   },
+   "system": "skeletal",
+   "color": "#ebddc1",
+   "description": {
+    "en": "2nd right rib – true rib (attaches to the sternum via its own costal cartilage).",
+    "th": "ซี่โครงขวาซี่ที่ 2 – ซี่โครงแท้ (ต่อกับกระดูกอกด้วยกระดูกอ่อนของตัวเอง)"
+   }
+  },
+  {
+   "id": 106,
+   "key": "rib_right_3",
+   "name": {
+    "en": "Right rib 3",
+    "th": "ซี่โครงขวาซี่ที่ 3"
+   },
+   "system": "skeletal",
+   "color": "#e6d7ba",
+   "description": {
+    "en": "3rd right rib – true rib (attaches to the sternum via its own costal cartilage).",
+    "th": "ซี่โครงขวาซี่ที่ 3 – ซี่โครงแท้ (ต่อกับกระดูกอกด้วยกระดูกอ่อนของตัวเอง)"
+   }
+  },
+  {
+   "id": 107,
+   "key": "rib_right_4",
+   "name": {
+    "en": "Right rib 4",
+    "th": "ซี่โครงขวาซี่ที่ 4"
+   },
+   "system": "skeletal",
+   "color": "#e2d2b3",
+   "description": {
+    "en": "4th right rib – true rib (attaches to the sternum via its own costal cartilage).",
+    "th": "ซี่โครงขวาซี่ที่ 4 – ซี่โครงแท้ (ต่อกับกระดูกอกด้วยกระดูกอ่อนของตัวเอง)"
+   }
+  },
+  {
+   "id": 108,
+   "key": "rib_right_5",
+   "name": {
+    "en": "Right rib 5",
+    "th": "ซี่โครงขวาซี่ที่ 5"
+   },
+   "system": "skeletal",
+   "color": "#deccac",
+   "description": {
+    "en": "5th right rib – true rib (attaches to the sternum via its own costal cartilage).",
+    "th": "ซี่โครงขวาซี่ที่ 5 – ซี่โครงแท้ (ต่อกับกระดูกอกด้วยกระดูกอ่อนของตัวเอง)"
+   }
+  },
+  {
+   "id": 109,
+   "key": "rib_right_6",
+   "name": {
+    "en": "Right rib 6",
+    "th": "ซี่โครงขวาซี่ที่ 6"
+   },
+   "system": "skeletal",
+   "color": "#d9c6a5",
+   "description": {
+    "en": "6th right rib – true rib (attaches to the sternum via its own costal cartilage).",
+    "th": "ซี่โครงขวาซี่ที่ 6 – ซี่โครงแท้ (ต่อกับกระดูกอกด้วยกระดูกอ่อนของตัวเอง)"
+   }
+  },
+  {
+   "id": 110,
+   "key": "rib_right_7",
+   "name": {
+    "en": "Right rib 7",
+    "th": "ซี่โครงขวาซี่ที่ 7"
+   },
+   "system": "skeletal",
+   "color": "#d5c09d",
+   "description": {
+    "en": "7th right rib – true rib (attaches to the sternum via its own costal cartilage).",
+    "th": "ซี่โครงขวาซี่ที่ 7 – ซี่โครงแท้ (ต่อกับกระดูกอกด้วยกระดูกอ่อนของตัวเอง)"
+   }
+  },
+  {
+   "id": 111,
+   "key": "rib_right_8",
+   "name": {
+    "en": "Right rib 8",
+    "th": "ซี่โครงขวาซี่ที่ 8"
+   },
+   "system": "skeletal",
+   "color": "#d0ba96",
+   "description": {
+    "en": "8th right rib – false rib (cartilage joins the costal margin).",
+    "th": "ซี่โครงขวาซี่ที่ 8 – ซี่โครงเทียม (กระดูกอ่อนไปรวมที่ขอบซี่โครง)"
+   }
+  },
+  {
+   "id": 112,
+   "key": "rib_right_9",
+   "name": {
+    "en": "Right rib 9",
+    "th": "ซี่โครงขวาซี่ที่ 9"
+   },
+   "system": "skeletal",
+   "color": "#ccb48f",
+   "description": {
+    "en": "9th right rib – false rib (cartilage joins the costal margin).",
+    "th": "ซี่โครงขวาซี่ที่ 9 – ซี่โครงเทียม (กระดูกอ่อนไปรวมที่ขอบซี่โครง)"
+   }
+  },
+  {
+   "id": 113,
+   "key": "rib_right_10",
+   "name": {
+    "en": "Right rib 10",
+    "th": "ซี่โครงขวาซี่ที่ 10"
+   },
+   "system": "skeletal",
+   "color": "#c8af88",
+   "description": {
+    "en": "10th right rib – false rib (cartilage joins the costal margin).",
+    "th": "ซี่โครงขวาซี่ที่ 10 – ซี่โครงเทียม (กระดูกอ่อนไปรวมที่ขอบซี่โครง)"
+   }
+  },
+  {
+   "id": 114,
+   "key": "rib_right_11",
+   "name": {
+    "en": "Right rib 11",
+    "th": "ซี่โครงขวาซี่ที่ 11"
+   },
+   "system": "skeletal",
+   "color": "#c3a981",
+   "description": {
+    "en": "11th right rib – floating rib (no anterior attachment).",
+    "th": "ซี่โครงขวาซี่ที่ 11 – ซี่โครงลอย (ไม่มีจุดเกาะด้านหน้า)"
+   }
+  },
+  {
+   "id": 115,
+   "key": "rib_right_12",
+   "name": {
+    "en": "Right rib 12",
+    "th": "ซี่โครงขวาซี่ที่ 12"
+   },
+   "system": "skeletal",
+   "color": "#bfa37a",
+   "description": {
+    "en": "12th right rib – floating rib (no anterior attachment).",
+    "th": "ซี่โครงขวาซี่ที่ 12 – ซี่โครงลอย (ไม่มีจุดเกาะด้านหน้า)"
+   }
+  },
+  {
+   "id": 116,
+   "key": "sternum",
+   "name": {
+    "en": "Sternum",
+    "th": "กระดูกอก"
+   },
+   "system": "skeletal",
+   "color": "#f2e2b6",
+   "description": {
+    "en": "Breastbone: manubrium, body and xiphoid process.",
+    "th": "กระดูกอก ประกอบด้วยแมนูเบรียม ตัวกระดูกอก และลิ้นปี่ (xiphoid)"
+   }
+  },
+  {
+   "id": 117,
+   "key": "costal_cartilages",
+   "name": {
+    "en": "Costal cartilages",
+    "th": "กระดูกอ่อนซี่โครง"
+   },
+   "system": "skeletal",
+   "color": "#a3e4d7",
+   "description": {
+    "en": "Hyaline cartilage joining ribs to the sternum; may calcify with age.",
+    "th": "กระดูกอ่อนใสเชื่อมซี่โครงกับกระดูกอก อาจมีหินปูนเกาะเมื่ออายุมากขึ้น"
+   }
+  }
+ ]
+}

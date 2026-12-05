@@ -1,0 +1,122 @@
+{
+ "tours": [
+  {
+   "id": "l1-level",
+   "title": { "en": "The L1 level (transpyloric plane)", "th": "ระดับ L1 (ระนาบทรานส์ไพลอริก)" },
+   "summary": { "en": "Key landmarks at the first lumbar vertebra.", "th": "จุดสังเกตสำคัญที่ระดับกระดูกสันหลังเอวชิ้นที่ 1" },
+   "steps": [
+    {
+     "title": { "en": "Find L1", "th": "หา L1" },
+     "text": { "en": "L1 is the first vertebra without a rib. Count up from the sacrum or down from T12 (which carries rib 12). Use the sagittal view to count.", "th": "L1 คือกระดูกสันหลังชิ้นแรกที่ไม่มีซี่โครง นับขึ้นจากกระดูกกระเบนเหน็บ หรือนับลงจาก T12 (ที่มีซี่โครงซี่ที่ 12) ใช้ภาพ sagittal ช่วยนับ" },
+     "focus": "vertebrae_L1", "highlight": ["vertebrae_L1", "vertebrae_T12", "rib_left_12", "rib_right_12"], "window": "bone"
+    },
+    {
+     "title": { "en": "Kidneys and renal hila", "th": "ไตและขั้วไต" },
+     "text": { "en": "The renal hila lie close to L1 (left slightly higher than right). Both kidneys sit in the retroperitoneum beside the psoas muscles.", "th": "ขั้วไตอยู่ใกล้ระดับ L1 (ซ้ายสูงกว่าขวาเล็กน้อย) ไตทั้งสองอยู่หลังเยื่อบุช่องท้องข้างกล้ามเนื้อโซแอส" },
+     "focus": "kidney_left", "highlight": ["kidney_left", "kidney_right", "iliopsoas_left", "iliopsoas_right"], "window": "abdomen"
+    },
+    {
+     "title": { "en": "Pancreas", "th": "ตับอ่อน" },
+     "text": { "en": "The pancreatic neck lies in front of L1, anterior to the portal–splenic confluence. Follow the gland from the head (in the duodenal C-loop) to the tail near the splenic hilum.", "th": "คอตับอ่อนอยู่หน้า L1 ด้านหน้าจุดรวมหลอดเลือดดำพอร์ทัล-ม้าม ไล่ดูจากส่วนหัว (ในโค้งลำไส้เล็กส่วนต้น) ไปจนถึงส่วนหางใกล้ขั้วม้าม" },
+     "focus": "pancreas", "highlight": ["pancreas", "duodenum", "portal_vein_and_splenic_vein", "spleen"], "window": "abdomen"
+    },
+    {
+     "title": { "en": "Great vessels", "th": "หลอดเลือดใหญ่" },
+     "text": { "en": "The aorta lies left-anterior of the vertebral body; the IVC lies to the right. Compare their densities with the window set to soft tissue.", "th": "เอออร์ตาอยู่ด้านหน้าซ้ายของตัวกระดูกสันหลัง IVC อยู่ด้านขวา เปรียบเทียบความหนาแน่นในหน้าต่างเนื้อเยื่ออ่อน" },
+     "focus": "aorta", "highlight": ["aorta", "inferior_vena_cava"], "window": "soft"
+    },
+    {
+     "title": { "en": "Spinal cord – conus", "th": "ไขสันหลัง – โคนัส" },
+     "text": { "en": "In adults the spinal cord usually ends (conus medullaris) at L1–L2; below this the canal contains the cauda equina.", "th": "ในผู้ใหญ่ ไขสันหลังมักสิ้นสุด (conus medullaris) ที่ระดับ L1–L2 ต่ำกว่านั้นในช่องกระดูกสันหลังเป็นรากประสาท cauda equina" },
+     "focus": "spinal_cord", "highlight": ["spinal_cord", "vertebrae_L1", "vertebrae_L2"], "window": "soft", "view": "sagittal"
+    }
+   ]
+  },
+  {
+   "id": "upper-abdomen",
+   "title": { "en": "Upper abdomen", "th": "ช่องท้องส่วนบน" },
+   "summary": { "en": "Solid organs and hollow viscera of the upper abdomen.", "th": "อวัยวะตันและอวัยวะกลวงในช่องท้องส่วนบน" },
+   "steps": [
+    {
+     "title": { "en": "Liver", "th": "ตับ" },
+     "text": { "en": "The liver fills the right upper quadrant under the diaphragm. Use the liver window (W150/L60) to see subtle density differences.", "th": "ตับอยู่เต็มช่องท้องขวาบนใต้กะบังลม ใช้หน้าต่างตับ (W150/L60) เพื่อดูความแตกต่างความหนาแน่นเล็กน้อย" },
+     "focus": "liver", "highlight": ["liver"], "window": "liver"
+    },
+    {
+     "title": { "en": "Gallbladder", "th": "ถุงน้ำดี" },
+     "text": { "en": "Near-water density sac in the gallbladder fossa on the inferior surface of the liver.", "th": "ถุงที่มีความหนาแน่นใกล้น้ำ อยู่ในแอ่งถุงน้ำดีใต้ผิวล่างของตับ" },
+     "focus": "gallbladder", "highlight": ["gallbladder", "liver"], "window": "abdomen"
+    },
+    {
+     "title": { "en": "Stomach and spleen", "th": "กระเพาะอาหารและม้าม" },
+     "text": { "en": "The stomach lies in the left upper quadrant, often with an air–fluid level. The spleen sits posterolateral to it, against the diaphragm.", "th": "กระเพาะอาหารอยู่ช่องท้องซ้ายบน มักเห็นระดับลม-น้ำ ม้ามอยู่ด้านหลังข้างของกระเพาะ ชิดกะบังลม" },
+     "focus": "stomach", "highlight": ["stomach", "spleen"], "window": "abdomen"
+    },
+    {
+     "title": { "en": "Adrenal glands", "th": "ต่อมหมวกไต" },
+     "text": { "en": "Thin Y- or λ-shaped glands above the kidneys. The right lies behind the IVC; the left lies lateral to the left crus of the diaphragm.", "th": "ต่อมบางรูปตัว Y หรือ λ เหนือไต ข้างขวาอยู่หลัง IVC ข้างซ้ายอยู่ด้านข้างขากะบังลมซ้าย" },
+     "focus": "adrenal_gland_right", "highlight": ["adrenal_gland_right", "adrenal_gland_left", "inferior_vena_cava"], "window": "abdomen"
+    },
+    {
+     "title": { "en": "Duodenum and colon", "th": "ลำไส้เล็กส่วนต้นและลำไส้ใหญ่" },
+     "text": { "en": "The duodenum curves around the pancreatic head; the transverse colon hangs anteriorly and the ascending/descending colon lie in the flanks.", "th": "ลำไส้เล็กส่วนต้นโค้งรอบหัวตับอ่อน ลำไส้ใหญ่ส่วนขวางห้อยอยู่ด้านหน้า ส่วนขาขึ้น/ขาลงอยู่ด้านข้างลำตัว" },
+     "focus": "duodenum", "highlight": ["duodenum", "colon", "pancreas"], "window": "abdomen"
+    }
+   ]
+  },
+  {
+   "id": "mediastinum",
+   "title": { "en": "Mediastinum", "th": "ช่องกลางทรวงอก (Mediastinum)" },
+   "summary": { "en": "Heart, great vessels, airway and oesophagus (needs a chest CT).", "th": "หัวใจ หลอดเลือดใหญ่ ทางเดินหายใจ และหลอดอาหาร (ต้องใช้ CT ทรวงอก)" },
+   "steps": [
+    {
+     "title": { "en": "Heart", "th": "หัวใจ" },
+     "text": { "en": "The heart occupies the middle mediastinum. Use the mediastinal window (W350/L40).", "th": "หัวใจอยู่ในช่องกลางทรวงอกส่วนกลาง ใช้หน้าต่าง mediastinum (W350/L40)" },
+     "focus": "heart", "highlight": ["heart", "atrial_appendage_left"], "window": "mediastinum"
+    },
+    {
+     "title": { "en": "Aortic arch and branches", "th": "โค้งเอออร์ตาและแขนง" },
+     "text": { "en": "From right to left the arch gives the brachiocephalic trunk, left common carotid and left subclavian arteries.", "th": "จากขวาไปซ้าย โค้งเอออร์ตาให้แขนง brachiocephalic trunk, left common carotid และ left subclavian" },
+     "focus": "aorta", "highlight": ["aorta", "brachiocephalic_trunk", "common_carotid_artery_left", "subclavian_artery_left"], "window": "mediastinum"
+    },
+    {
+     "title": { "en": "Veins", "th": "หลอดเลือดดำ" },
+     "text": { "en": "The left brachiocephalic vein crosses anterior to the arch branches and joins the right to form the SVC, which drains into the right atrium.", "th": "หลอดเลือดดำ brachiocephalic ซ้ายพาดผ่านหน้าแขนงของโค้งเอออร์ตา รวมกับเส้นขวาเป็น SVC แล้วเข้าหัวใจห้องบนขวา" },
+     "focus": "superior_vena_cava", "highlight": ["superior_vena_cava", "brachiocephalic_vein_left", "brachiocephalic_vein_right"], "window": "mediastinum"
+    },
+    {
+     "title": { "en": "Trachea and oesophagus", "th": "หลอดลมและหลอดอาหาร" },
+     "text": { "en": "The trachea is anterior; the oesophagus lies behind it and slightly to the left. Switch to the lung window to see the airway clearly.", "th": "หลอดลมอยู่ด้านหน้า หลอดอาหารอยู่ด้านหลังค่อนไปทางซ้าย เปลี่ยนเป็นหน้าต่างปอดเพื่อดูทางเดินหายใจชัดขึ้น" },
+     "focus": "trachea", "highlight": ["trachea", "esophagus"], "window": "lung"
+    }
+   ]
+  },
+  {
+   "id": "pelvis",
+   "title": { "en": "Pelvis and hip", "th": "เชิงกรานและข้อสะโพก" },
+   "summary": { "en": "Bony pelvis, gluteal muscles, iliac vessels and pelvic organs.", "th": "กระดูกเชิงกราน กล้ามเนื้อก้น หลอดเลือดอิเลียก และอวัยวะในอุ้งเชิงกราน" },
+   "steps": [
+    {
+     "title": { "en": "Bony pelvis", "th": "กระดูกเชิงกราน" },
+     "text": { "en": "Sacrum posteriorly and the two hip bones form the pelvic ring; the femoral heads articulate with the acetabula.", "th": "กระดูกกระเบนเหน็บด้านหลังและกระดูกสะโพกสองข้างเป็นวงแหวนเชิงกราน หัวกระดูกต้นขาต่อกับเบ้าสะโพก" },
+     "focus": "sacrum", "highlight": ["sacrum", "hip_left", "hip_right", "femur_left", "femur_right"], "window": "bone"
+    },
+    {
+     "title": { "en": "Gluteal muscles", "th": "กล้ามเนื้อก้น" },
+     "text": { "en": "Gluteus maximus is most superficial; medius and minimus lie deeper on the outer surface of the ilium.", "th": "กล้ามเนื้อก้นมัดใหญ่อยู่ตื้นที่สุด มัดกลางและมัดเล็กอยู่ลึกกว่าบนผิวด้านนอกของกระดูกปีกสะโพก" },
+     "focus": "gluteus_medius_left", "highlight": ["gluteus_maximus_left", "gluteus_medius_left", "gluteus_minimus_left", "gluteus_maximus_right", "gluteus_medius_right", "gluteus_minimus_right"], "window": "soft"
+    },
+    {
+     "title": { "en": "Iliac vessels", "th": "หลอดเลือดอิเลียก" },
+     "text": { "en": "The aorta bifurcates at about L4 into the common iliac arteries; the veins join at L5 to form the IVC, behind and to the right of the arteries.", "th": "เอออร์ตาแยกที่ประมาณ L4 เป็นหลอดเลือดแดงอิเลียก หลอดเลือดดำรวมกันที่ L5 เป็น IVC อยู่หลังและขวาของหลอดเลือดแดง" },
+     "focus": "iliac_artery_left", "highlight": ["iliac_artery_left", "iliac_artery_right", "iliac_vena_left", "iliac_vena_right"], "window": "soft"
+    },
+    {
+     "title": { "en": "Bladder and prostate", "th": "กระเพาะปัสสาวะและต่อมลูกหมาก" },
+     "text": { "en": "The bladder lies behind the pubic symphysis; in males the prostate is directly below it.", "th": "กระเพาะปัสสาวะอยู่หลังกระดูกหัวหน่าว ในเพศชายต่อมลูกหมากอยู่ใต้กระเพาะปัสสาวะโดยตรง" },
+     "focus": "urinary_bladder", "highlight": ["urinary_bladder", "prostate"], "window": "soft"
+    }
+   ]
+  }
+ ]
+}

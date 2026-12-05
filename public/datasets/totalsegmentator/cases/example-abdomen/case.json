@@ -1,0 +1,102 @@
+{
+ "id": "example-abdomen",
+ "title": {
+  "en": "Abdomen–pelvis CT (TotalSegmentator example)",
+  "th": "CT ช่องท้อง–เชิงกราน (ตัวอย่าง TotalSegmentator)"
+ },
+ "description": {
+  "en": "Real de-identified CT, 3 mm isotropic, from the TotalSegmentator test data. Labels were generated automatically by TotalSegmentator (fast model) and may contain errors.",
+  "th": "ภาพ CT จริงที่ลบข้อมูลระบุตัวตนแล้ว ความละเอียด 3 มม. จากข้อมูลทดสอบของ TotalSegmentator ป้ายกำกับสร้างอัตโนมัติด้วย TotalSegmentator (โมเดล fast) อาจมีความคลาดเคลื่อน"
+ },
+ "modality": "CT",
+ "dimensions": [
+  122,
+  101,
+  112
+ ],
+ "spacing": [
+  3.0,
+  3.0,
+  3.0
+ ],
+ "levels": [
+  {
+   "name": "preview",
+   "ct": "ct_preview.nii.gz",
+   "seg": "seg_preview.nii.gz",
+   "bytes": 253022
+  },
+  {
+   "name": "full",
+   "ct": "ct.nii.gz",
+   "seg": "seg.nii.gz",
+   "bytes": 1890114
+  }
+ ],
+ "labelsPresent": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  14,
+  18,
+  19,
+  20,
+  21,
+  22,
+  25,
+  26,
+  27,
+  28,
+  29,
+  30,
+  31,
+  32,
+  33,
+  52,
+  63,
+  64,
+  65,
+  66,
+  67,
+  68,
+  75,
+  76,
+  77,
+  78,
+  79,
+  80,
+  81,
+  82,
+  83,
+  84,
+  85,
+  86,
+  87,
+  88,
+  89,
+  98,
+  99,
+  100,
+  101,
+  102,
+  103,
+  110,
+  111,
+  112,
+  113,
+  114,
+  115,
+  117
+ ],
+ "source": "https://github.com/wasserth/TotalSegmentator (tests/reference_files/example_ct.nii.gz)",
+ "license": "Apache-2.0 (TotalSegmentator repository)",
+ "references": []
+}

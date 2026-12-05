@@ -1,0 +1,23 @@
+{
+ "datasets": [
+  {
+   "id": "totalsegmentator",
+   "name": {
+    "en": "TotalSegmentator",
+    "th": "TotalSegmentator"
+   },
+   "labels": "datasets/totalsegmentator/labels.json",
+   "tours": "datasets/totalsegmentator/tours.json",
+   "cases": [
+    {
+     "id": "example-abdomen",
+     "title": {
+      "en": "Abdomen–pelvis CT (TotalSegmentator example)",
+      "th": "CT ช่องท้อง–เชิงกราน (ตัวอย่าง TotalSegmentator)"
+     },
+     "manifest": "datasets/totalsegmentator/cases/example-abdomen/case.json"
+    }
+   ]
+  }
+ ]
+}
